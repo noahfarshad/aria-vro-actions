@@ -1,0 +1,17 @@
+# Node / JS tooling
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# vRO build artifacts
+*.local.package
